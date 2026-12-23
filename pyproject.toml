@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalbench-lite"
+version = "1.0.0"
+description = "evalbench-lite - zero-dependency offline LLM prompt cassette evaluator and regression runner"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "kentsmallt" }]
+requires-python = ">=3.9"
+keywords = ["llm", "evals", "prompt-regression", "cassette", "llm-testing", "benchmark", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+evalbench-lite = "evalbench_lite:main"
+
+[project.urls]
+Homepage = "https://kentsmallt.github.io/devsecops-kits/"
+Repository = "https://github.com/kentsmallt/evalbench-lite"
+"Pro Kit" = "https://kentsmallt.github.io/devsecops-kits/"
+"Gumroad Store" = "https://nutty230.gumroad.com"
+
+[tool.setuptools]
+py-modules = ["evalbench_lite"]
