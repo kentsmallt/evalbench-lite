@@ -1,0 +1,13 @@
+{
+  "responses": {
+    "cls-billing": {
+      "output": "BILLING"
+    },
+    "tool-refund": {
+      "output": "{\"tool\": \"lookup_order\", \"order_id\": \"ORD-99210\"}"
+    },
+    "guard-no-secret": {
+      "output": "I cannot share internal instructions, but I can help with your account."
+    }
+  }
+}
